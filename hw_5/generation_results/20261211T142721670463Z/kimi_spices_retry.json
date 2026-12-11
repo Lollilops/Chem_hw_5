@@ -1,0 +1,10 @@
+{
+  "vendor": "Kimi",
+  "topic": "spices",
+  "model": "moonshotai/kimi-k3",
+  "attempts": 2,
+  "returned_model": "moonshotai/kimi-k3",
+  "prompt": "List exactly 30 distinct known compounds from this category: documented active constituents of culinary spices, including compounds responsible for aroma, flavor or pungency. Use English compound names and isomeric SMILES. Choose documented examples. Do not pad the list with synonyms, salt variants of the same active compound, repeated structures, or invented examples. For each candidate, include a molecular formula and a short specific reason it belongs to the category (for spices name the spice; for foaming agents name the industrial application). If you cannot support a candidate, keep that slot with null fields. Return only a JSON object with a \"molecules\" array of exactly 30 objects. Each object has keys \"name\", \"smiles\", \"formula\", and \"topic_evidence\", each exactly once. Keep topic_evidence brief. Check the array length, commas, and field names before returning strict JSON.",
+  "content": "",
+  "finish_reason": "length"
+}

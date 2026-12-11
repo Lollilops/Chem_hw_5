@@ -1,0 +1,6 @@
+vendor,topic,model,returned_model,status,error,returned,valid,unique_valid,validity,uniqueness,unique_valid_yield,flagged,name_exact,name_same_connectivity,name_mismatch,name_unverified
+Qwen,penicillins,qwen/qwen3-30b-a3b-instruct-2507,qwen/qwen3-30b-a3b-instruct-2507,error,"Expecting ',' delimiter: line 105 column 7 (char 4418)",,,,,,,,,,,
+Kimi,penicillins,moonshotai/kimi-k2.5,moonshotai/kimi-k2.5,ok,,30.0,30.0,29.0,1.0,0.9666666666666667,0.9666666666666667,23.0,4.0,3.0,23.0,0.0
+OpenAI,penicillins,openai/gpt-4.1-mini,openai/gpt-4.1-mini,ok,,30.0,20.0,19.0,0.6666666666666666,0.95,0.6333333333333333,30.0,0.0,0.0,20.0,10.0
+Qwen,spices,qwen/qwen3-30b-a3b-instruct-2507,qwen/qwen3-30b-a3b-instruct-2507,ok,,30.0,30.0,21.0,1.0,0.7,0.7,29.0,1.0,0.0,24.0,5.0
+Qwen,foaming_agents,qwen/qwen3-30b-a3b-instruct-2507,qwen/qwen3-30b-a3b-instruct-2507,ok,,30.0,27.0,16.0,0.9,0.5925925925925926,0.5333333333333333,30.0,0.0,0.0,13.0,17.0

@@ -1,0 +1,10 @@
+vendor,topic,model,attempts,status,error
+Kimi,penicillins,moonshotai/kimi-k3,1,error,APITimeoutError
+Kimi,spices,moonshotai/kimi-k3,1,error,APITimeoutError
+Kimi,foaming_agents,moonshotai/kimi-k3,1,error,APIStatusError (HTTP 402)
+OpenAI,penicillins,openai/gpt-6.1-terra,1,error,APIStatusError (HTTP 402)
+OpenAI,spices,openai/gpt-6.1-terra,1,error,APIStatusError (HTTP 402)
+OpenAI,foaming_agents,openai/gpt-6.1-terra,1,error,APIStatusError (HTTP 402)
+Qwen,penicillins,qwen/qwen3.8-flash,1,error,APIStatusError (HTTP 402)
+Qwen,spices,qwen/qwen3.8-flash,1,error,APIStatusError (HTTP 402)
+Qwen,foaming_agents,qwen/qwen3.8-flash,1,error,APIStatusError (HTTP 402)

@@ -1,0 +1,3 @@
+vendor,topic,model,attempts,status,error,returned_model,returned,valid,unique_valid,validity,uniqueness,unique_valid_yield,flagged,name_exact,name_same_connectivity,name_mismatch,name_unverified
+Kimi,penicillins,moonshotai/kimi-k2.5,1,error,APITimeoutError,,,,,,,,,,,,
+Kimi,spices,moonshotai/kimi-k2.5,1,ok,,moonshotai/kimi-k2.5,30.0,29.0,29.0,0.9666666666666667,1.0,0.9666666666666667,16.0,11.0,2.0,12.0,5.0

@@ -1,0 +1,10 @@
+vendor,topic,model,attempts,returned_model,status,returned,valid,unique_valid,validity,uniqueness,unique_valid_yield,flagged,name_exact,name_same_connectivity,name_mismatch,name_unverified,error
+Kimi,penicillins,moonshotai/kimi-k2.5,1,moonshotai/kimi-k2.5,ok,30.0,30.0,28.0,1.0,0.9333333333333333,0.9333333333333333,25.0,4.0,1.0,25.0,0.0,
+Kimi,spices,moonshotai/kimi-k2.5,1,moonshotai/kimi-k2.5,ok,30.0,30.0,30.0,1.0,1.0,1.0,13.0,16.0,1.0,13.0,0.0,
+Kimi,foaming_agents,moonshotai/kimi-k2.5,2,moonshotai/kimi-k2.5,ok,30.0,30.0,29.0,1.0,0.9666666666666667,0.9666666666666667,9.0,13.0,2.0,8.0,7.0,
+OpenAI,penicillins,openai/gpt-3.5-turbo,1,,error,,,,,,,,,,,,NotFoundError (HTTP 404)
+OpenAI,spices,openai/gpt-3.5-turbo,1,,error,,,,,,,,,,,,NotFoundError (HTTP 404)
+OpenAI,foaming_agents,openai/gpt-3.5-turbo,1,,error,,,,,,,,,,,,NotFoundError (HTTP 404)
+Qwen,penicillins,qwen/qwen-2.5-72b-instruct,2,qwen/qwen-2.5-72b-instruct,error,,,,,,,,,,,,"ожидалось 30 записей, получено 33"
+Qwen,spices,qwen/qwen-2.5-72b-instruct,1,qwen/qwen-2.5-72b-instruct,ok,30.0,20.0,19.0,0.6666666666666666,0.95,0.6333333333333333,30.0,0.0,0.0,20.0,10.0,
+Qwen,foaming_agents,qwen/qwen-2.5-72b-instruct,2,qwen/qwen-2.5-72b-instruct,error,,,,,,,,,,,,Expecting value: line 1 column 1 (char 0)
