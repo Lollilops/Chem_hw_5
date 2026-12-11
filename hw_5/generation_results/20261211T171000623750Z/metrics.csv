@@ -1,0 +1,10 @@
+vendor,topic,model,attempts,returned_model,status,returned,valid,unique_valid,validity,uniqueness,unique_valid_yield,flagged,name_exact,name_same_connectivity,name_mismatch,name_unverified
+Kimi,penicillins,moonshotai/kimi-k3.1-pro,1,moonshotai/kimi-k3.1-pro,ok,30,30,30,1.0,1.0,1.0,3,22,6,2,0
+Kimi,spices,moonshotai/kimi-k3.1-pro,1,moonshotai/kimi-k3.1-pro,ok,30,30,30,1.0,1.0,1.0,2,26,1,2,1
+Kimi,foaming_agents,moonshotai/kimi-k3.1-pro,1,moonshotai/kimi-k3.1-pro,ok,30,30,30,1.0,1.0,1.0,5,20,1,5,4
+OpenAI,penicillins,openai/gpt-6.2-sol,1,openai/gpt-6.2-sol,ok,30,30,30,1.0,1.0,1.0,0,19,11,0,0
+OpenAI,spices,openai/gpt-6.2-sol,1,openai/gpt-6.2-sol,ok,30,30,30,1.0,1.0,1.0,0,29,0,0,1
+OpenAI,foaming_agents,openai/gpt-6.2-sol,1,openai/gpt-6.2-sol,ok,30,30,30,1.0,1.0,1.0,0,30,0,0,0
+Qwen,penicillins,qwen/qwen4-max,1,qwen/qwen4-max,ok,30,30,30,1.0,1.0,1.0,3,6,14,1,9
+Qwen,spices,qwen/qwen4-max,1,qwen/qwen4-max,ok,30,30,30,1.0,1.0,1.0,8,17,3,6,4
+Qwen,foaming_agents,qwen/qwen4-max,1,qwen/qwen4-max,ok,30,27,27,0.9,1.0,0.9,8,22,0,4,4
