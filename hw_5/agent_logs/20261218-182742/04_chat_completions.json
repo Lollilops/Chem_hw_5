@@ -1,0 +1,143 @@
+{
+  "method": "POST",
+  "url": "https://api.proxyapi.ru/v1/chat/completions",
+  "body": {
+    "model": "moonshotai/kimi-k2.5",
+    "stream": false,
+    "messages": [
+      {
+        "content": "Для химической задачи сначала list_skills, потом load_skill, затем следуй инструкции из skill и вызывай chemistry tools.",
+        "role": "system"
+      },
+      {
+        "content": "Сделай InChIKey для CCO.",
+        "role": "user"
+      },
+      {
+        "content": null,
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "functions.list_skills:0",
+            "function": {
+              "name": "list_skills",
+              "arguments": "{}"
+            }
+          }
+        ]
+      },
+      {
+        "content": "skills пусто",
+        "role": "tool",
+        "tool_call_id": "functions.list_skills:0"
+      },
+      {
+        "content": "Поскольку список skills пуст, я выполню задачу напрямую. Для получения InChIKey мне нужно сначала конвертировать SMILES в InChI, а затем InChI в InChIKey.",
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "functions.smiles_to_inchi:1",
+            "function": {
+              "name": "smiles_to_inchi",
+              "arguments": "{\"smiles\": \"CCO\"}"
+            }
+          }
+        ]
+      },
+      {
+        "content": "InChI=1S/C2H6O/c1-2-3/h3H,2H2,1H3",
+        "role": "tool",
+        "tool_call_id": "functions.smiles_to_inchi:1"
+      },
+      {
+        "content": null,
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "type": "function",
+            "id": "functions.inchi_to_inchikey:2",
+            "function": {
+              "name": "inchi_to_inchikey",
+              "arguments": "{\"inchi\": \"InChI=1S/C2H6O/c1-2-3/h3H,2H2,1H3\"}"
+            }
+          }
+        ]
+      },
+      {
+        "content": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+        "role": "tool",
+        "tool_call_id": "functions.inchi_to_inchikey:2"
+      }
+    ],
+    "temperature": 0.0,
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "list_skills",
+          "description": "Список доступных skills (имя + description).",
+          "parameters": {
+            "properties": {},
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "load_skill",
+          "description": "Загрузить полный текст SKILL.md по имени папки.",
+          "parameters": {
+            "properties": {
+              "name": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "smiles_to_inchi",
+          "description": "SMILES → InChI.",
+          "parameters": {
+            "properties": {
+              "smiles": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "smiles"
+            ],
+            "type": "object"
+          }
+        }
+      },
+      {
+        "type": "function",
+        "function": {
+          "name": "inchi_to_inchikey",
+          "description": "InChI → InChIKey.",
+          "parameters": {
+            "properties": {
+              "inchi": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "inchi"
+            ],
+            "type": "object"
+          }
+        }
+      }
+    ]
+  }
+}
